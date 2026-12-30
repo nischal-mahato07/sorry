@@ -1,0 +1,148 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+background:linear-gradient(135deg,#ff9ec4,#ff4f81,#ff7eb3);
+overflow:hidden;
+}
+
+.card{
+width:100%;
+max-width:380px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(15px);
+border:1px solid rgba(255,255,255,.3);
+border-radius:25px;
+padding:25px;
+text-align:center;
+color:#fff;
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+animation:fade 1.2s;
+z-index:10;
+}
+
+h1{
+font-size:28px;
+margin-bottom:10px;
+}
+
+h2{
+font-size:22px;
+margin-bottom:15px;
+}
+
+p{
+line-height:1.7;
+font-size:15px;
+}
+
+.heart{
+font-size:60px;
+margin:20px 0;
+animation:beat 1s infinite;
+}
+
+button{
+margin-top:15px;
+padding:12px 30px;
+font-size:16px;
+border:none;
+border-radius:30px;
+background:#fff;
+color:#ff2d6f;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#loveBox{
+margin-top:20px;
+padding:20px;
+border-radius:20px;
+background:rgba(255,255,255,.18);
+display:none;
+animation:fade 1s;
+}
+
+#loveBox.show{
+display:block;
+}
+
+.hearts span{
+position:absolute;
+bottom:-50px;
+font-size:25px;
+animation:float 10s linear infinite;
+}
+
+.hearts span:nth-child(1){left:5%;animation-delay:0s;}
+.hearts span:nth-child(2){left:20%;animation-delay:2s;}
+.hearts span:nth-child(3){left:40%;animation-delay:4s;}
+.hearts span:nth-child(4){left:60%;animation-delay:1s;}
+.hearts span:nth-child(5){left:80%;animation-delay:3s;}
+.hearts span:nth-child(6){left:95%;animation-delay:5s;}
+
+@keyframes float{
+0%{
+transform:translateY(0);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+}
+
+@keyframes beat{
+0%,100%{
+transform:scale(1);
+}
+50%{
+transform:scale(1.2);
+}
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@media(max-width:480px){
+.card{
+padding:20px;
+}
+
+h1{
+font-size:24px;
+}
+
+h2{
+font-size:20px;
+}
+
+p{
+font-size:14px;
+}
+}                                                                     
